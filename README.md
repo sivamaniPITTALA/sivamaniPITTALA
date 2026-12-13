@@ -15,6 +15,7 @@ I build systems and security-oriented software across programmable networks (P4)
 
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
+| **[03_underwater_exploration_aricmse2024](https://github.com/sivamaniPITTALA/03_underwater_exploration_aricmse2024)** | Python, PyTorch, ONNX | Physics-informed underwater image restoration (`PI-ColorUNetV2`), radiative-transfer & psychometric audits, and SUIM segmentation benchmarks |
 | **[data-plane-security-p4](https://github.com/sivamaniPITTALA/data-plane-security-p4)** | P4 | Programmable data-plane security modules for ARP poisoning, IP spoofing, and DHCP snooping mitigation |
 | **[industrial-equipment-health-monitoring](https://github.com/sivamaniPITTALA/industrial-equipment-health-monitoring)** | Python, FastAPI, HTML/JS | Multi-sensor predictive maintenance scoring, 1D-CNN classifier, REST API, and live monitoring dashboard |
 | **[research-data-analyst-portfolio](https://github.com/sivamaniPITTALA/research-data-analyst-portfolio)** | Python, SQL | Retail sales KPI & cohort SQL queries, RFM + K-Means customer segmentation, and time-series forecasting |
